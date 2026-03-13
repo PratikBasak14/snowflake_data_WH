@@ -1,0 +1,27 @@
+ship_id,supp_id,med_name,qty,unit_price,ship_date,status
+s1001,101,aspirin,500,5.50,2025-03-01,delivered
+s1002,102,ibuprofen,200,8.00,2025-03-01,shipped
+s1003,103,insulin,50,120.00,2025-03-02,delivered
+s1004,101,aspirin,300,5.50,2025-03-02,pending
+s1005,104,vitamin c,1000,3.25,2025-03-03,delivered
+s1006,102,ibuprofen,null,8.00,2025-03-03,cancelled
+s1007,105,amoxicillin,150,25.00,2025-03-04,delivered
+s1008,101,aspirin,400,5.50,2025-03-04,delivered
+s1009,103,insulin,30,120.00,2025-03-05,shipped
+s1010,104,vitamin c,800,3.25,2025-03-05,delivered
+s1011,101,aspirin,100,null,2025-03-06,pending
+s1012,102,ibuprofen,250,8.00,2025-03-06,delivered
+s1013,105,amoxicillin,200,25.00,2025-03-07,delivered
+s1014,103,insulin,45,120.00,2025-03-07,delivered
+s1015,104,vitamin c,1200,3.25,2025-03-08,shipped
+s1016,106,metformin,600,12.50,2025-03-08,delivered
+s1017,107,lipitor,300,45.00,2025-03-09,shipped
+s1018,108,zoloft,200,60.00,2025-03-09,delivered
+s1019,101,aspirin,450,5.50,2025-03-10,delivered
+s1020,102,ibuprofen,150,8.00,2025-03-10,pending
+s1021,106,metformin,null,12.50,2025-03-11,delivered
+s1022,107,lipitor,100,45.00,2025-03-11,cancelled
+s1023,108,zoloft,500,60.00,2025-03-12,delivered
+s1024,105,amoxicillin,300,25.00,2025-03-12,shipped
+s1025,103,insulin,10,120.00,2025-03-13,delivered
+s1001,101,aspirin,500,5.50,2025-03-01,delivered

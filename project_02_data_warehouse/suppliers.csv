@@ -1,0 +1,11 @@
+id,name,contact,address,city,region,ingest_date
+101,global pharma,dr. smith,123 pill lane,new york,ny,2025-01-01
+102,biohealth inc,ms. jones,456 cure st,boston,ma,2025-01-01
+103,medivance,null,789 relief blvd,miami,fl,2025-01-01
+104,purelabs,mr. white,101 oxygen rd,denver,co,2025-01-01
+105,wellness co,dr. brown,222 heart dr,austin,tx,2025-02-15
+101,global pharma,dr. smith,999 health ave,new york,ny,2025-02-15
+106,nova care,ms. davis,555 star rd,seattle,wa,2025-02-15
+107,apex med,null,444 peak ln,phoenix,az,2025-03-01
+108,lifeline,mr. green,333 pulse st,chicago,il,2025-03-01
+102,biohealth inc,ms. jones,777 lab way,boston,ma,2025-03-10
